@@ -1,98 +1,151 @@
-# 👋 Hey, I'm Dhruv Khanna
 
-### Full-Stack Developer | Software Engineer | Problem Solver
+<div align="center">
 
-I enjoy engineering applications that solve real-world problems, exploring complex software architectures, and turning ideas into functional products.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=190&section=header&text=Dhruv%20Khanna&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Ideas%20Into%20Software&descAlignY=60&descSize=17" width="100%" />
 
-- 🚀 Building full-stack applications with modern JavaScript and TypeScript ecosystems.
-- 🧠 Exploring AI engineering, Retrieval-Augmented Generation (RAG), embeddings, and LLM-powered applications.
-- ⚙️ Working with real-time systems, collaborative applications, dependency graphs, and backend architectures.
-- 💻 Practicing Data Structures & Algorithms and strengthening problem-solving skills using C++.
-- 🔍 Interested in system design, software architecture, and building scalable, maintainable applications.
+### Full-Stack Developer · Software Engineer · Problem Solver
 
----
+<a href="https://linkedin.com/in/Dhruv%20Khanna"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:khannadhruv242@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://instagram.com/dhruvkhanna78"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 
-## 🌐 Connect With Me
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=17&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Full-Stack+Development;Exploring+AI+%26+RAG+Systems;Building+Real-Time+Applications;Always+Learning%2C+Always+Building" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/Dhruv%20Khanna)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dhruvkhanna78)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khannadhruv242@gmail.com)
+</div>
 
 ---
 
-## 💻 Tech Stack & Tools
+## About Me
 
-### Languages
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+I'm a developer who enjoys engineering applications that solve real-world problems. I like exploring complex software architectures, understanding how systems work behind the scenes, and turning ideas into functional products.
 
-### Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Konva](https://img.shields.io/badge/Konva-0D83CD?style=for-the-badge)
-
-### Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-
-### Databases & Data Management
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### AI Engineering & Code Intelligence
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
-![Embeddings](https://img.shields.io/badge/Embeddings-4B8BBE?style=for-the-badge)
-![AST Parsing](https://img.shields.io/badge/AST_Parsing-555555?style=for-the-badge)
-![Graphology](https://img.shields.io/badge/Graphology-228B22?style=for-the-badge)
-
-### Real-Time Systems & Collaboration
-![Yjs](https://img.shields.io/badge/Yjs-8A2BE2?style=for-the-badge)
-![Hocuspocus](https://img.shields.io/badge/Hocuspocus-6C63FF?style=for-the-badge)
-![WebSockets](https://img.shields.io/badge/WebSockets-333333?style=for-the-badge)
-
-### Developer Tools & Workflow
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?style=for-the-badge&logo=pnpm&logoColor=white)
+- Building full-stack applications with modern JavaScript and TypeScript ecosystems.
+- Exploring AI engineering, RAG, embeddings, and LLM-powered applications.
+- Working with real-time systems, collaborative applications, dependency graphs, and backend architectures.
+- Practicing Data Structures & Algorithms using C++.
+- Interested in system design, software architecture, and scalable applications.
 
 ---
 
-## 🚀 Featured Projects
+## Tech Universe
 
-### 🔍 CodeAtlas — AI-Powered Codebase Intelligence
-An AI-assisted codebase exploration platform combining AST parsing, dependency graphs, embeddings, and RAG to help developers understand unfamiliar repositories, explore code relationships, ask contextual questions, and analyze change impact.
+<div align="center">
 
-**Key Technologies:** React, TypeScript, Node.js, Express, Graphology, Gemini API, RAG, Embeddings, TypeScript-ESTree.
+**LANGUAGES**
 
-### 🎨 CoSketch — Real-Time Collaborative Workspace
-A collaborative workspace featuring synchronized whiteboard interactions, shared editing, and real-time user collaboration using modern real-time communication technologies.
+<img src="https://skillicons.dev/icons?i=cpp,js,ts" />
 
-**Key Technologies:** React, TypeScript, Node.js, Yjs, Hocuspocus, Konva, Tailwind CSS.
+**FRONTEND**
 
-### ⚡ TAAR — Real-Time Collaborative Application
-A room-based collaborative application built around real-time communication, allowing users to collaborate through shared sessions and synchronized interactions.
+<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
 
-**Key Technologies:** React, Node.js, Socket.IO, JavaScript, MongoDB.
+**BACKEND & DATABASES**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+
+**REAL-TIME & COLLABORATION**
+
+<img src="https://skillicons.dev/icons?i=socketio" />
+
+**TOOLS & PLATFORMS**
+
+<img src="https://skillicons.dev/icons?i=git,github,npm,pnpm" />
+
+**AI & CODE INTELLIGENCE**
+
+`Google Gemini` · `RAG` · `Embeddings` · `AST Parsing` · `Graphology`
+
+**ADDITIONAL TECHNOLOGIES**
+
+`Konva` · `Yjs` · `Hocuspocus` · `WebSockets` · `REST APIs`
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## Featured Projects
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dhruvkhanna78&theme=github_dark&hide_border=true&show_icons=true&include_all_commits=true)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=dhruvkhanna78&theme=github-dark&hide_border=true)
+### CodeAtlas
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvkhanna78&theme=github_dark&hide_border=true&layout=compact)
+**AI-Powered Codebase Intelligence**
+
+An AI-assisted codebase exploration platform combining AST parsing, dependency graphs, embeddings, and RAG to help developers understand unfamiliar repositories.
+
+- Explore code relationships.
+- Ask contextual questions about code.
+- Analyze change impact.
+- Navigate repository dependencies.
+
+**Stack**
+
+`React` `TypeScript` `Node.js` `Express` `Graphology` `Gemini API` `RAG` `Embeddings` `TypeScript-ESTree`
+
+</td>
+<td width="50%" valign="top">
+
+### CoSketch
+
+**Real-Time Collaborative Workspace**
+
+A collaborative workspace built around synchronized whiteboard interactions and shared editing experiences.
+
+- Real-time user collaboration.
+- Shared editing and synchronization.
+- Interactive whiteboard experience.
+- Collaborative sessions.
+
+**Stack**
+
+`React` `TypeScript` `Node.js` `Yjs` `Hocuspocus` `Konva` `Tailwind CSS`
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### TAAR
+
+**Real-Time Collaborative Application**
+
+A room-based collaborative application focused on real-time communication and synchronized interactions.
+
+- Room-based collaboration.
+- Real-time communication.
+- Shared sessions and synchronized interactions.
+
+**Stack**
+
+`React` `Node.js` `Socket.IO` `JavaScript` `MongoDB`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 💡 Engineering is a continuous learning process.
-*Build. Break. Understand. Improve.*
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=dhruvkhanna78&show_icons=true&theme=github_dark&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dhruvkhanna78&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=dhruvkhanna78&theme=github-dark&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Building. Learning. Improving.
+
+*Curiosity drives the code. Consistency builds the engineer.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:0F172A&height=100&section=footer" width="100%" />
+
+</div>
