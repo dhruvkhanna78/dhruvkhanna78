@@ -144,7 +144,7 @@
 
 ### Building. Learning. Improving.
 
-*Curiosity drives the code. Consistency builds the engineer.*
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Random Dev Quote" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338CA,55:1E1B4B,100:070B14&height=115&section=footer" width="100%" />
 
